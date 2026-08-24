@@ -12,18 +12,11 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/text-112/img/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
       "src": "/makebeauty/makebeautyicon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
-
     {
 
       "src": "/makebeauty/makebeauty2.png",
